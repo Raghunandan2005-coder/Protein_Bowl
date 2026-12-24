@@ -1,0 +1,77 @@
+
+/* =================================
+   PROTEIN BOWL - GLOBAL DESIGN
+================================= */
+
+:root {
+  /* Brand colours */
+  --color-primary: #173D2B;
+  --color-primary-light: #28543D;
+  --color-cream: #F6F1E7;
+  --color-gold: #D5A66D;
+  --color-white: #FFFFFF;
+
+  /* Text colours */
+  --color-heading: #202820;
+  --color-text: #626B62;
+  --color-muted: #929991;
+
+  /* UI colours */
+  --color-border: #E7E8E1;
+  --color-background: #FFFFFF;
+
+  /* Typography */
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* React root */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
